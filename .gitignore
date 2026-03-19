@@ -1,0 +1,25 @@
+# EEG Data (large files, download separately if needed)
+data/
+
+# Generated outputs (can be re-created by running the code)
+*.npy
+*.pth
+*.png
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
